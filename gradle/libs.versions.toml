@@ -1,9 +1,9 @@
 [versions]
 jackson = "2.22.1"
-junit = "6.1.0"
+junit = "6.1.2"
 retrofit2 = "3.0.0"
 slf4j = "2.0.18"
-errorprone = "2.49.0"
+errorprone = "2.50.0"
 
 [libraries]
 errorprone_annotations = { module = "com.google.errorprone:error_prone_annotations", version.ref = "errorprone" }
